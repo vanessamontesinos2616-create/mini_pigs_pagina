@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Ticket de compra Mini Pigs</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+       <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Bootstrap icons-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/estiloticket.css" rel="stylesheet" />
+    </head>
+    <body background="assets\rayas_vertical.jpg">
+        <!-- Product section-->
+        <section class="py-5">
+            <div class="container px-4 px-lg-5 my-5">
+                <div class="row gx-4 gx-lg-5 align-items-center">
+                    <div class="col-md-6"><img class="card-img-top mb-5 mb-md-0" src="assets\ticketcompra.png" alt="..." /></div>
+                    <div class="col-md-6">
+    <h1 class="display-5 fw-bolder">Ticket de compra</h1>
+    <div class="p-4 rounded-3 shadow-sm mb-4 text-dark" style="background-color: #fff9db; border: 1px solid #ffe066;">
+  <p id="t-op1" class="mb-2 fs-5">Opción 1: Cargando...</p>
+  <p id="t-op2" class="mb-3 fs-5">Opción 2: Cargando...</p>
+  <hr class="my-2" style="border-color: #ffd43b;">
+  <p id="t-total" class="mb-0 fw-bold fs-4">TOTAL A PAGAR: $0.00 MXN</p>
+</div>
+    <div class="d-flex gap-3">
+    <button class="btn btn-cacao btn-lg" type="button" id="btnAlerta">
+        Confirmar pedido
+    </button>
+    <a href="pedido.html" class="btn btn-cacao btn-lg">
+        Regresar
+    </a>
+</div>
+</div>
+</div>
+    </div>
+</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer-minipigs mt-5">
+  <div class="container">
+    <p class="mb-1 fw-bold fs-5">Mini Pigs — Postres hechos con amor</p>
+    <p class="mb-0">
+      Síguenos en Instagram:
+      <a href="https://instagram.com/_minipigs" target="_blank" rel="noopener noreferrer">
+        @_minipigs
+      </a>
+    </p>
+  </div>
+</footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <script>
+  const op1Guardada = localStorage.getItem("opcion1Ticket");
+  const op2Guardada = localStorage.getItem("opcion2Ticket");
+  const totalGuardado = localStorage.getItem("totalTicket");
+
+  if (op1Guardada) {
+    document.getElementById("t-op1").textContent = op1Guardada;
+  } else {
+    document.getElementById("t-op1").textContent = "Opción 1: Sin datos guardados";
+  }
+
+  if (op2Guardada) {
+    document.getElementById("t-op2").textContent = op2Guardada;
+  } else {
+    document.getElementById("t-op2").textContent = "Opción 2: Sin datos guardados";
+  }
+
+  if (totalGuardado) {
+    document.getElementById("t-total").textContent = totalGuardado;
+  } else {
+    document.getElementById("t-total").textContent = "TOTAL A PAGAR: $0.00 MXN";
+  }
+
+  document.getElementById("btnAlerta").addEventListener("click", () => {
+    Swal.fire({
+      position: "top-end",
+      icon: "success",
+      title: "¡Orden guardada y enviada! Puedes ir a la sucursal por tu pedido ☻",
+      showConfirmButton: false,
+      timer: 2000
+    });
+  });
+</script>
+    </body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Pedido Mini Pigs bootstrap</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/estilopedido.css" rel="stylesheet" />
+
+    </head>
+    <body id="page-top">
+        <body background="assets\polkadots.jpg">
+        
+        <section class="page-section" id="contact">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">☺ ¡ARMA TU PEDIDO! ☺</h2>
+                    <h3 class="section-subheading text-muted">Bienvenido a Mini Pigs, selecciona tus productos y genera tu ticket!.</h3>
+                </div>
+                <form id="contactForm" data-sb-form-api-token="API_TOKEN">
+                    <div class="row align-items-stretch mb-5">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <!-- Name input-->
+                                <input class="form-control" id="name" type="text" placeholder="Your Name *" data-sb-validations="required" />
+                                <div class="invalid-feedback" data-sb-feedback="name:required">A name is required.</div>
+                            </div>
+                            <div class="form-group">
+                                <!-- Email address input-->
+                                <input class="form-control" id="email" type="email" placeholder="Your Email *" data-sb-validations="required,email" />
+                                <div class="invalid-feedback" data-sb-feedback="email:required">An email is required.</div>
+                                <div class="invalid-feedback" data-sb-feedback="email:email">Email is not valid.</div>
+                            </div>
+                            <div class="form-group mb-md-0">
+                                <div class="mb-3">
+                                <input class="form-control" id="phone" type="tel" placeholder="Your Phone *" data-sb-validations="required" />
+                                <div class="invalid-feedback" data-sb-feedback="phone:required">A phone number is required.</div>
+                            </div>
+  <div class="row mb-4">
+    <div class="col-md-6 mb-3 mb-md-0">
+      <div class="p-3 bg-light rounded text-dark">
+        <label for="opcion1" class="form-label fw-bold">Opción 1:</label>
+        <select id="opcion1" class="form-select mb-2">
+          <option value="0">Elige un postre...</option>
+          <option value="55">Mini Hot Cakes ($55)</option>
+          <option value="35">Vaquitas ($35)</option>
+          <option value="35">Panqués ($35)</option>
+          <option value="40">Donitas ($40)</option>
+        </select>
+
+        <label for="cant1" class="form-label">Cantidad:</label>
+        <input type="number" id="cant1" class="form-control" value="0" min="0">
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="p-3 bg-light rounded text-dark">
+        <label for="opcion2" class="form-label fw-bold">Opción 2:</label>
+        <select id="opcion2" class="form-select mb-2">
+          <option value="0">Elige un postre o extra...</option>
+          <option value="55">Mini Hot Cakes ($55)</option>
+          <option value="35">Vaquitas ($35)</option>
+          <option value="40">Donitas ($40)</option>
+          <option value="35">Panqués ($35)</option>
+          <option value="10">Ingrediente Extra ($10)</option>
+        </select>
+
+        <label for="cant2" class="form-label">Cantidad:</label>
+        <input type="number" id="cant2" class="form-control" value="0" min="0">
+      </div>
+    </div>
+  </div>
+  <div class="row justify-content-center mb-4">
+    <div class="col-md-8">
+      <div class="p-3 bg-light rounded text-dark">
+        <p id="respostre1" class="mb-1"><strong>Opción 1:</strong> Ninguno</p>
+        <p id="respostre2" class="mb-2"><strong>Opción 2:</strong> Ninguno</p>
+        <hr class="my-2">
+        <p id="resultado" class="mb-0 fw-bold fs-5">TOTAL A PAGAR: $0.00 MXN</p>
+      </div>
+    </div>
+  </div>
+</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="form-group form-group-textarea mb-md-0">
+                                <p><strong>Ven a recoger tu pedido en nuestra sucursal:</strong></p>
+                        
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3756.603805664376!2d-99.086548!3d19.6869013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f3002dab8685%3A0x7adc17a46f84f97f!2sMini%20Pigs!5e0!3m2!1ses-419!2smx!4v1794106523526!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Submit success message-->
+                    <!---->
+                    <!-- This is what your users will see when the form-->
+                    <!-- has successfully submitted-->
+                    <div class="d-none" id="submitSuccessMessage">
+                        <div class="text-center text-white mb-3">
+                            <div class="fw-bolder">Form submission successful!</div>
+                            To activate this form, sign up at
+                            <br />
+                            <a href="https://startbootstrap.com/solution/contact-forms">https://startbootstrap.com/solution/contact-forms</a>
+                        </div>
+                    </div>
+                    <!-- Submit error message-->
+                    <!---->
+                    <!-- This is what your users will see when there is-->
+                    <!-- an error submitting the form-->
+                    <div class="d-none" id="submitErrorMessage"><div class="text-center text-danger mb-3">Error sending message!</div></div>
+                    <div class="text-center d-flex justify-content-center gap-3 flex-wrap"><button class="btn btn-cacao btn-lg" id="ordenar" type="button">Ordenar</button>
+                        <button class="btn btn-cacao btn-lg" id="irTicket" type="button">Ver / Imprimir Ticket</button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+        <footer class="footer-minipigs mt-5">
+  <div class="container">
+    <p class="mb-1 fw-bold fs-5">Mini Pigs — Postres hechos con amor</p>
+    <p class="mb-0">
+      Síguenos en Instagram:
+      <a href="https://instagram.com/_minipigs" target="_blank" rel="noopener noreferrer">
+        @_minipigs
+      </a>
+    </p>
+  </div>
+</footer>
+       
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scriptspedido.js"></script>
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <!-- * *                               SB Forms JS                               * *-->
+        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+ <script>
+  let textoOp1 = "Opción 1: Ninguno (Cant: 0)";
+  let textoOp2 = "Opción 2: Ninguno (Cant: 0)";
+  let textoTotal = "TOTAL A PAGAR: $0.00 MXN";
+
+  document.getElementById("ordenar").addEventListener("click", () => {
+    const precio1 = Number(document.getElementById("opcion1").value);
+    const cant1 = Number(document.getElementById("cant1").value) || 0;
+
+    const precio2 = Number(document.getElementById("opcion2").value);
+    const cant2 = Number(document.getElementById("cant2").value) || 0;
+
+    let nombre1 = "Ninguno";
+    let nombre2 = "Ninguno";
+
+    switch (precio1) {
+      case 55:
+        nombre1 = "Mini Hot Cakes ($55.00)";
+        break;
+      case 35:
+        nombre1 = "Vaquitas / Panqués ($35.00)";
+        break;
+      case 40:
+        nombre1 = "Donitas ($40.00)";
+        break;
+      default:
+        nombre1 = "Ninguno";
+        break;
+    }
+
+    switch (precio2) {
+      case 55:
+        nombre2 = "Mini Hot Cakes ($55.00)";
+        break;
+      case 35:
+        nombre2 = "Vaquitas / Panqués ($35.00)";
+        break;
+      case 40:
+        nombre2 = "Donitas ($40.00)";
+        break;
+      case 10:
+        nombre2 = "Ingrediente Extra ($10.00)";
+        break;
+      default:
+        nombre2 = "Ninguno";
+        break;
+    }
+
+    const subtotal1 = precio1 * cant1;
+    const subtotal2 = precio2 * cant2;
+    const totalPagar = subtotal1 + subtotal2;
+
+    textoOp1 = "Opción 1: " + nombre1 + " (Cantidad: " + cant1 + ")";
+    textoOp2 = "Opción 2: " + nombre2 + " (Cantidad: " + cant2 + ")";
+    textoTotal = "TOTAL A PAGAR: $" + totalPagar.toFixed(2) + " MXN";
+
+    document.getElementById("respostre1").textContent = textoOp1;
+    document.getElementById("respostre2").textContent = textoOp2;
+    document.getElementById("resultado").textContent = textoTotal;
+
+    localStorage.setItem("opcion1Ticket", textoOp1);
+    localStorage.setItem("opcion2Ticket", textoOp2);
+    localStorage.setItem("totalTicket", textoTotal);
+  });
+
+  document.getElementById("irTicket").addEventListener("click", () => {
+    localStorage.setItem("opcion1Ticket", textoOp1);
+    localStorage.setItem("opcion2Ticket", textoOp2);
+    localStorage.setItem("totalTicket", textoTotal);
+    window.location.href = "ticket.html";
+  });
+</script>
+    </body>
+</html>
